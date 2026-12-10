@@ -71,6 +71,7 @@ html.js section{background:transparent}
 .stage{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;padding-block:90px 40px}
 html.js .pin{height:230vh}
 html.js .pin .stage{position:sticky;top:0;height:100svh;min-height:0}
+html.js .feat .stage{align-items:start;padding-top:clamp(64px,9svh,96px)}
 .feat .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center;width:100%}
 .feat figure{margin:0;justify-self:center;width:min(100%,calc(76svh * 1193 / 1600),612px)}
 .feat figure img{width:100%;height:auto;border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
@@ -154,11 +155,8 @@ html.js section.app,section.app{background:#e9f2fb}
 .screens figcaption{margin-top:12px}
 .screens figcaption b{display:block;font-family:Karantina,sans-serif;font-size:30px;line-height:1}
 .screens figcaption span{color:#4a5272;font-size:15px}
-.reflect{margin-top:clamp(60px,7vw,100px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:end}
-.reflect blockquote{margin:0;font-family:Karantina,sans-serif;font-size:clamp(40px,4.6vw,66px);line-height:1;color:#1b2340;text-wrap:balance}
-.reflect blockquote::before{content:"”";color:#d9466a}
-.reflect cite{display:block;font-style:normal;color:#4a5272;font-size:15px;margin-top:10px;font-family:Assistant,sans-serif}
 .note{font-size:14px;color:#5b6382;max-width:52ch}
+.app .note{margin-top:clamp(36px,4vw,56px)}
 
 /* symbol project: white paper and the park's sky blue */
 html.js section.sym,section.sym{background:#fff}
@@ -196,7 +194,12 @@ html.js section.sym,section.sym{background:#fff}
 .sym cite{display:block;font-style:normal;color:#4a5872;font-size:15px;margin-top:10px;font-family:Assistant,sans-serif}
 
 /* social posts */
-.posts{padding-block:clamp(70px,9vw,130px)}
+.posts{padding-block:clamp(70px,9vw,130px) clamp(36px,4vw,60px)}
+.gate{padding-block:clamp(56px,7vw,100px) 0;border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
+.gate .gk{display:inline-flex;align-items:center;gap:12px;color:var(--acc);font-weight:700;font-size:15px;letter-spacing:.08em}
+.gate .gk::before{content:"";width:44px;height:3px;border-radius:2px;background:var(--acc)}
+.gate .big{font-size:clamp(76px,10vw,150px);margin-top:10px}
+.gate p{color:var(--soft);max-width:46ch;margin-top:12px;font-size:clamp(17px,1.4vw,20px)}
 .posthead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
 .posthead .desc{font-size:clamp(18px,1.4vw,20px)}
 .feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:clamp(30px,4vw,50px)}
@@ -240,7 +243,7 @@ dialog .cap b{font-family:Karantina,sans-serif;font-size:36px;font-weight:700}
 dialog button{font:600 16px Assistant,sans-serif;color:var(--ink);background:transparent;border:1px solid color-mix(in srgb,var(--ink) 40%,transparent);border-radius:99px;padding:10px 20px;min-height:44px;cursor:pointer}
 
 @media(max-width:900px){
-.hero .wrap,.about .wrap,.feat .wrap,.split .wrap,.tools,.peak .wrap,.outro,.apphead,.reflect,.symhead,.stage2,.posthead{grid-template-columns:minmax(0,1fr)}
+.hero .wrap,.about .wrap,.feat .wrap,.split .wrap,.tools,.peak .wrap,.outro,.apphead,.symhead,.stage2,.posthead{grid-template-columns:minmax(0,1fr)}
 .feed{grid-template-columns:repeat(2,minmax(0,1fr))}
 .symhero{order:-1;width:min(80%,360px)}
 .phases{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -284,10 +287,10 @@ html.js .feat figure img{transform:none;clip-path:none}
   <nav aria-label="ניווט ראשי">
     <a href="#tools">כלים</a>
     <a href="#about">עליי</a>
-    <a href="#works">עבודות</a>
     <a href="#design">אפליקציה</a>
     <a href="#symbol">סמל</a>
     <a href="#posts">פוסטים</a>
+    <a href="#works">ציורים</a>
   </nav>
 </header>
 
@@ -347,79 +350,6 @@ html.js .feat figure img{transform:none;clip-path:none}
     <div>
       <p>אני עוברת בין טכניקות מגוונות מקו דיו מדויק לכתם צבע חופשי. מה שמחבר את העבודות הוא דמויות עם נוכחות, פלטה צבעונית ותשומת לב לטקסטורה.</p>
       <p>אני מביאה את השפה הזו לעולם העיצוב הגרפי והרשתות.</p>
-      <div class="tally">
-        <div><b>7</b><span>ציורים ואיורים</span></div>
-        <div><b>6</b><span>טכניקות וחומרים</span></div>
-        <div><b>2</b><span>פרויקטים בעיצוב גרפי</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="pin feat" id="works" data-act="pin" data-bg="#1e1029" style="--sbg:#1e1029">
-  <div class="stage">
-    <div class="wrap">
-      <figure><img class="zoomable" src="img/work1.jpg" width="1193" height="1600" alt="דמות בשמלה כתומה ושיער ורוד, מוקפת קווי דיו שחורים וזורמים" data-title="שיער של רוח"></figure>
-      <div>
-        <h2 class="big">שיער של רוח</h2>
-        <p class="med">דיו וצבעי מים על נייר</p>
-        <p class="desc">קווי דיו צפופים זורמים סביב הדמות כמו רוח, ובמרכז שלהם כתם צבע רטוב וחם. הניגוד בין הקו הגרפי המדויק לבין הצבע שבורח ממנו הוא לב העבודה.</p>
-        <blockquote>ממשטח של קווים בשחור לבן נולדת דמות צבעונית אחת.</blockquote>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="railwrap" data-act="flow" data-bg="#0d1726" style="--sbg:#0d1726">
-  <div class="wrap railhead">
-    <h2>ארבעה עולמות</h2>
-    <p>מבד מצויר ועד נייר שחור, מצבעי מים ועד פסטל שמן. לכל עבודה החומר שמתאים לסיפור שלה.</p>
-  </div>
-</section>
-<section class="pan" id="rail" data-act="pin" data-bg="#0d1726" style="--sbg:#0d1726">
-  <div class="stage">
-    <div class="track">
-      <figure class="card">
-        <img class="zoomable" src="img/work2.jpg" width="1200" height="1600" alt="ענף סחלב עם שלושה פרחים ורודים מול ים טורקיז, צוק חום וחוף עם מרקם גבישי" data-title="סחלב">
-        <figcaption><h3>סחלב</h3><p class="med">אקריליק וחומרי מרקם על בד</p><p class="desc">ענף סחלב ורוד עולה מול חוף: ים טורקיז, צוק חום ושמיים ורודים. קצף הגלים עשוי מרקם גבישי נוצץ שנותן לבד עומק שמזמין לגעת.</p></figcaption>
-      </figure>
-      <figure class="card">
-        <img class="zoomable" src="img/work3.jpg" width="1600" height="1208" alt="עצים לבנים שענפיהם מסתיימים בעיגולים צבעוניים על רקע שחור מנוקד" data-title="יער של כוכבים">
-        <figcaption><h3>יער של כוכבים</h3><p class="med">פסטל שמן על נייר שחור</p><p class="desc">עצים של אור צומחים מתוך חלל שחור, וכל ענף נגמר בכוכב. קומפוזיציה צפופה וצבעונית שנקודות לבנות קטנות מחזיקות יחד.</p></figcaption>
-      </figure>
-      <figure class="card">
-        <img class="zoomable" src="img/work4.jpg" width="1209" height="1600" alt="פרה חומה ולבנה מקרבת את האף אל הצופה באחו ירוק עם פרחים" data-title="פנים אל פנים">
-        <figcaption><h3>פנים אל פנים</h3><p class="med">צבעי מים על נייר</p><p class="desc">פרה סקרנית מתקרבת אל העדשה. פרספקטיבה של עדשה רחבה מגדילה את האף ומקטינה את הגוף, ויוצרת רגע מצחיק שמרגיש כמו צילום מהטלפון.</p></figcaption>
-      </figure>
-      <figure class="card">
-        <img class="zoomable" src="img/work5.jpg" width="1200" height="1600" alt="שני עצי דקל נוטים מעל חוף חולי, ים טורקיז עם גלים לבנים ומפרשית באופק" data-title="חוף של דקלים">
-        <figcaption><h3>חוף של דקלים</h3><p class="med">אקריליק על בד</p><p class="desc">שני דקלים נוטים מעל חוף בהיר, ים טורקיז ומפרשית אחת באופק. משיכות מכחול עבות בעננים ובגלים, וצללים סגולים של כפות הדקלים על החול.</p></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="split" data-act="flow" data-bg="#1a1022" style="--sbg:#1a1022">
-  <div class="wrap">
-    <figure><img class="zoomable tilt" src="img/work6.jpg" width="1193" height="1600" alt="פרח צהוב גדול עם מרכז ספירלי ורוד מול שמיים כהים מלאי בועות" data-title="פרח בלילה של בועות"></figure>
-    <div>
-      <h2>פרח בלילה של בועות</h2>
-      <p class="med">טושים ועט ג'ל על נייר</p>
-      <p class="desc">פרח צהוב ענק מול לילה מלא בועות. שכבות של קווים, נקודות וסלסולים בונות טקסטורה עשירה, כמעט כמו רקמה, וכל בועה משקפת צבעים משלה.</p>
-    </div>
-  </div>
-</section>
-
-<section class="peak" data-act="pin" data-bg="#120e1b" style="--sbg:#120e1b">
-  <div class="stage">
-    <div class="paper" aria-hidden="true"></div>
-    <div class="wrap">
-      <div class="disc"><img class="zoomable" src="img/work7.jpg" width="1600" height="1184" alt="דיוקן בעיפרון של נערה עם אוזני חתול ושפם מסולסל" data-title="פילטר"></div>
-      <div class="txt">
-        <h2 class="big">פילטר, מצויר ביד</h2>
-        <p class="med">עיפרון על נייר</p>
-        <p class="desc">אוזני חתול ושפם מסולסל, כמו פילטר מהרשתות, רק בעיפרון. הצללה עדינה, מבט ישיר וחיוך של רגע לא מתוכנן. החיבור בין שפת הרשת לבין עבודת יד הוא בדיוק המקום שבו אני רוצה לעבוד.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -466,10 +396,7 @@ html.js .feat figure img{transform:none;clip-path:none}
       </div>
     </div>
 
-    <div class="reflect">
-      <blockquote>למדתי על עצמי שאני יכולה להתגבר על אתגרים משמעותיים, למשל אני ביישנית והצלחתי לערוך מספר ריאיונות עם האמהות.<cite>מתוך הרפלקציה שלי בספר הפרויקט</cite></blockquote>
-      <p class="note">המסכים עוצבו ב-Adobe InDesign.</p>
-    </div>
+    <p class="note">המסכים עוצבו ב-Adobe InDesign.</p>
   </div>
 </section>
 
@@ -551,13 +478,89 @@ html.js .feat figure img{transform:none;clip-path:none}
   </div>
 </section>
 
+<section class="gate" id="works" data-act="flow" data-bg="#1e1029" style="--sbg:#1e1029">
+  <div class="wrap">
+    <span class="gk">הצד האומנותי</span>
+    <h2 class="big">ציורים ואיורים</h2>
+    <p>דיו, צבעי מים, אקריליק, פסטל שמן, טושים ועיפרון. עבודות יד על נייר ועל בד.</p>
+  </div>
+</section>
+
+<section class="pin feat" data-act="pin" data-bg="#1e1029" style="--sbg:#1e1029">
+  <div class="stage">
+    <div class="wrap">
+      <figure><img class="zoomable" src="img/work1.jpg" width="1193" height="1600" alt="דמות בשמלה כתומה ושיער ורוד, מוקפת קווי דיו שחורים וזורמים" data-title="שיער של רוח"></figure>
+      <div>
+        <h2 class="big">שיער של רוח</h2>
+        <p class="med">דיו וצבעי מים על נייר</p>
+        <p class="desc">קווי דיו צפופים זורמים סביב הדמות כמו רוח, ובמרכז שלהם כתם צבע רטוב וחם. הניגוד בין הקו הגרפי המדויק לבין הצבע שבורח ממנו הוא לב העבודה.</p>
+        <blockquote>ממשטח של קווים בשחור לבן נולדת דמות צבעונית אחת.</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="railwrap" data-act="flow" data-bg="#0d1726" style="--sbg:#0d1726">
+  <div class="wrap railhead">
+    <h2>ארבעה עולמות</h2>
+    <p>מבד מצויר ועד נייר שחור, מצבעי מים ועד פסטל שמן. לכל עבודה החומר שמתאים לסיפור שלה.</p>
+  </div>
+</section>
+<section class="pan" id="rail" data-act="pin" data-bg="#0d1726" style="--sbg:#0d1726">
+  <div class="stage">
+    <div class="track">
+      <figure class="card">
+        <img class="zoomable" src="img/work2.jpg" width="1200" height="1600" alt="ענף סחלב עם שלושה פרחים ורודים מול ים טורקיז, צוק חום וחוף עם מרקם גבישי" data-title="סחלב">
+        <figcaption><h3>סחלב</h3><p class="med">אקריליק וחומרי מרקם על בד</p><p class="desc">ענף סחלב ורוד עולה מול חוף: ים טורקיז, צוק חום ושמיים ורודים. קצף הגלים עשוי מרקם גבישי נוצץ שנותן לבד עומק שמזמין לגעת.</p></figcaption>
+      </figure>
+      <figure class="card">
+        <img class="zoomable" src="img/work3.jpg" width="1600" height="1208" alt="עצים לבנים שענפיהם מסתיימים בעיגולים צבעוניים על רקע שחור מנוקד" data-title="יער של כוכבים">
+        <figcaption><h3>יער של כוכבים</h3><p class="med">פסטל שמן על נייר שחור</p><p class="desc">עצים של אור צומחים מתוך חלל שחור, וכל ענף נגמר בכוכב. קומפוזיציה צפופה וצבעונית שנקודות לבנות קטנות מחזיקות יחד.</p></figcaption>
+      </figure>
+      <figure class="card">
+        <img class="zoomable" src="img/work4.jpg" width="1209" height="1600" alt="פרה חומה ולבנה מקרבת את האף אל הצופה באחו ירוק עם פרחים" data-title="פנים אל פנים">
+        <figcaption><h3>פנים אל פנים</h3><p class="med">צבעי מים על נייר</p><p class="desc">פרה סקרנית מתקרבת אל העדשה. פרספקטיבה של עדשה רחבה מגדילה את האף ומקטינה את הגוף, ויוצרת רגע מצחיק שמרגיש כמו צילום מהטלפון.</p></figcaption>
+      </figure>
+      <figure class="card">
+        <img class="zoomable" src="img/work5.jpg" width="1200" height="1600" alt="שני עצי דקל נוטים מעל חוף חולי, ים טורקיז עם גלים לבנים ומפרשית באופק" data-title="חוף של דקלים">
+        <figcaption><h3>חוף של דקלים</h3><p class="med">אקריליק על בד</p><p class="desc">שני דקלים נוטים מעל חוף בהיר, ים טורקיז ומפרשית אחת באופק. משיכות מכחול עבות בעננים ובגלים, וצללים סגולים של כפות הדקלים על החול.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="split" data-act="flow" data-bg="#1a1022" style="--sbg:#1a1022">
+  <div class="wrap">
+    <figure><img class="zoomable tilt" src="img/work6.jpg" width="1193" height="1600" alt="פרח צהוב גדול עם מרכז ספירלי ורוד מול שמיים כהים מלאי בועות" data-title="פרח בלילה של בועות"></figure>
+    <div>
+      <h2>פרח בלילה של בועות</h2>
+      <p class="med">טושים ועט ג'ל על נייר</p>
+      <p class="desc">פרח צהוב ענק מול לילה מלא בועות. שכבות של קווים, נקודות וסלסולים בונות טקסטורה עשירה, כמעט כמו רקמה, וכל בועה משקפת צבעים משלה.</p>
+    </div>
+  </div>
+</section>
+
+<section class="peak" data-act="pin" data-bg="#120e1b" style="--sbg:#120e1b">
+  <div class="stage">
+    <div class="paper" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="disc"><img class="zoomable" src="img/work7.jpg" width="1600" height="1184" alt="דיוקן בעיפרון של נערה עם אוזני חתול ושפם מסולסל" data-title="פילטר"></div>
+      <div class="txt">
+        <h2 class="big">פילטר, מצויר ביד</h2>
+        <p class="med">עיפרון על נייר</p>
+        <p class="desc">אוזני חתול ושפם מסולסל, כמו פילטר מהרשתות, רק בעיפרון. הצללה עדינה, מבט ישיר וחיוך של רגע לא מתוכנן. החיבור בין שפת הרשת לבין עבודת יד הוא בדיוק המקום שבו אני רוצה לעבוד.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="close" data-act="flow" data-bg="#161022" style="--sbg:#161022">
   <div class="wrap">
     <div class="outro">
       <h2>בואו ניצור משהו יחד<span>.</span></h2>
       <div>
         <p>אשמח לשמוע על משרות והזדמנויות בעיצוב גרפי, איור ותוכן לרשתות.</p>
-        <a class="cta" href="#works">לעבודות</a>
+        <a class="cta" href="#design">לעבודות</a>
       </div>
     </div>
     <footer><span>© 2026 אביב</span><span>ציור, איור ועיצוב</span></footer>
