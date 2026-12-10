@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אביב תיק עבודות</title>
+<meta name="claude:search" content="תיק עבודות אישי של מאיירת וציירת, בנוי כחוויית גלילה. שמונה עבודות בצבעי מים, אקריליק, פסטל שמן, טושים ועיפרון, כל אחת עם שם וטקסט קצר, פרויקט עיצוב אפליקציה לילדים עם סקיצות ומסכים, ורשימת כלים: Adobe Illustrator, Canva, עיצוב בעזרת בינה מלאכותית, Instagram ו-TikTok. רקע לילי שמשנה גוון תוך כדי גלילה, גלריה שזזה לרוחב ודיוקן בעיפרון שהדף שלו נפתח למסך מלא. Portfolio, gallery, scroll story.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: an artist's portfolio, a night gallery walk, warm and confident
+   IDEA   a sketchbook opened in the dark: each act takes its ground colour from the work on it
+   PICTURE the works themselves, large; hero = a torn print of Aviv with paint swatches cut from her pieces floating at different depths
+   COLOUR night #120e1b drifting to plum, deep sea, deep meadow; paper #f3f0ea for the pencil peak; marigold accent #f6a823 from her flower and dress
+   TYPE   Karantina (condensed Hebrew poster face) + Assistant
+   LAYOUT hero name right, print left; pinned feature; sideways rail of four works; split reveal; iris peak; closing meadow. Phone: everything stacks */
+:root{color-scheme:dark;--bg:#120e1b;--ink:#f6f1ea;--soft:#cdbfd9;--acc:#f6a823;--paper:#f3f0ea;--pink:#ff6f9a;--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Assistant,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:Karantina,Assistant,sans-serif;font-weight:700;line-height:.95;margin:0;text-wrap:balance;letter-spacing:.005em}
+h2{font-size:clamp(52px,7.4vw,104px)}
+h3{font-size:clamp(40px,4.6vw,64px)}
+p{margin:0;text-wrap:pretty}
+.med{color:var(--acc);font-weight:700;font-size:15px;margin:10px 0 12px}
+.desc{color:var(--soft);max-width:44ch}
+.prog{position:fixed;top:0;right:0;left:0;height:3px;background:var(--acc);transform-origin:100% 50%;transform:scaleX(0);z-index:30}
+.bar{position:fixed;top:0;right:0;left:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.logo{font-family:Karantina,sans-serif;font-size:34px;line-height:1;text-decoration:none}
+.bar nav{display:flex;gap:22px;flex-wrap:wrap}
+.bar nav a{text-decoration:none;font-weight:600;font-size:16px;padding:8px 2px;color:var(--soft);transition:color .2s}
+.bar nav a:hover{color:var(--ink)}
+section{position:relative;background:var(--sbg)}
+html.js section{background:transparent}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.zoomable{cursor:zoom-in}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding-block:110px 60px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,80px);align-items:center;width:100%;position:relative;z-index:2}
+.hero h1{font-size:clamp(150px,23vw,330px);line-height:.8;margin-bottom:22px}
+.hero h1 span{color:var(--acc)}
+.lede{font-size:clamp(19px,1.7vw,23px);max-width:30ch;color:var(--ink)}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+.tech li{border:1px solid color-mix(in srgb,var(--ink) 28%,transparent);border-radius:99px;padding:5px 14px;font-size:15px;color:var(--soft)}
+.print{justify-self:center;width:min(100%,420px);rotate:-3deg;filter:drop-shadow(0 26px 40px rgba(0,0,0,.45))}
+.chip{position:absolute;border-radius:50%;background-size:520%;box-shadow:0 18px 40px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.25);z-index:1}
+.c1{width:120px;height:120px;top:14%;left:44%;background-image:url(img/work3.jpg);background-position:12% 18%}
+.c2{width:70px;height:70px;top:72%;left:6%;background-image:url(img/work6.jpg);background-position:34% 22%}
+.c3{width:160px;height:160px;bottom:-40px;right:38%;background-image:url(img/work2.jpg);background-position:46% 40%;opacity:.85}
+.c4{width:54px;height:54px;top:22%;right:4%;background-image:url(img/work5.jpg);background-position:50% 44%}
+.c5{width:90px;height:90px;top:58%;left:47%;background-image:url(img/work8.jpg);background-position:22% 30%}
+
+/* about */
+.about{padding-block:clamp(56px,8vw,120px)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.about p{font-size:clamp(18px,1.5vw,21px);max-width:46ch}
+.about p+p{margin-top:14px;color:var(--soft)}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:18px;margin-top:34px}
+.tally b{display:block;font-family:Karantina,sans-serif;font-size:clamp(64px,7vw,96px);line-height:.9;color:var(--acc)}
+.tally span{color:var(--soft);font-size:15px}
+
+/* pin feature */
+.stage{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;padding-block:90px 40px}
+html.js .pin{height:230vh}
+html.js .pin .stage{position:sticky;top:0;height:100svh;min-height:0}
+.feat .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center;width:100%}
+.feat figure{margin:0;justify-self:center;width:min(100%,calc(76svh * 1193 / 1600),612px)}
+.feat figure img{width:100%;height:auto;border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+html.js .feat figure img{transform:scale(calc(.8 + var(--p,1) * .25)) rotate(calc((1 - var(--p,1)) * 4deg));clip-path:inset(calc((1 - min(1, var(--p,1) * 1.6)) * 14%) round 4px)}
+.feat .big{font-size:clamp(70px,10vw,150px)}
+.feat .desc{font-size:clamp(18px,1.4vw,20px)}
+.feat blockquote{margin:28px 0 0;padding-inline-start:18px;border-inline-start:3px solid var(--acc);font-size:15px;color:var(--soft);max-width:40ch}
+
+/* rail */
+.railhead{padding-block:clamp(60px,8vw,110px) 28px}
+.railhead p{color:var(--soft);max-width:48ch;margin-top:14px}
+html.js .pan{height:300vh}
+html.js .pan .stage{position:sticky;top:0;height:100svh;min-height:0;padding:0;align-items:center}
+.track{display:flex;gap:clamp(28px,4vw,64px);padding-inline:max(5vw,16px);width:max-content;will-change:transform}
+.card{margin:0;flex:none;width:auto}
+.card img{height:min(58svh,600px);width:auto;border-radius:4px;box-shadow:0 26px 50px rgba(0,0,0,.45)}
+.card figcaption{max-width:min(36ch,100%);margin-top:18px}
+.card h3{font-size:clamp(38px,3.6vw,52px)}
+.card .desc{font-size:16px}
+
+/* split reveal */
+.split{padding-block:clamp(70px,9vw,130px)}
+.split .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.split figure{margin:0}
+.split img{width:100%;border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.45);transition:transform .25s var(--ease)}
+html.js .split img{clip-path:inset(0 0 0 calc((1 - min(1, var(--p,1) * 3)) * 100%))}
+.split .desc{font-size:clamp(18px,1.4vw,20px)}
+.split.flip{padding-top:0}
+html.js .split.flip img{clip-path:inset(0 calc((1 - min(1, var(--p,1) * 3)) * 100%) 0 0)}
+
+/* peak */
+html.js .peak{height:280vh}
+html.js .peak .stage{position:sticky;top:0;height:100svh;min-height:0}
+.paper{position:absolute;inset:0;background:var(--paper);z-index:0}
+.peak .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;width:100%}
+.disc{width:min(100%,62svh,560px);aspect-ratio:1;border-radius:50%;overflow:hidden;justify-self:center;box-shadow:0 0 0 10px var(--paper),0 30px 70px rgba(0,0,0,.35)}
+.disc img{width:100%;height:100%;object-fit:cover}
+html.js .disc{transform:scale(calc(.88 + var(--p,1) * .14))}
+.peak .txt{color:#1d1820;transition:color .45s var(--ease)}
+.peak .txt .med{color:#b0590a}
+.peak .txt .desc{color:#4c4352;transition:color .45s var(--ease)}
+html.js .peak:not(.lit) .txt{color:var(--ink)}
+html.js .peak:not(.lit) .txt .med{color:var(--acc)}
+html.js .peak:not(.lit) .txt .desc{color:var(--soft)}
+.peak .big{font-size:clamp(76px,10.5vw,160px)}
+.peak .desc{font-size:clamp(18px,1.4vw,20px);margin-top:4px}
+
+/* design project: the app's own daylight pastel world */
+html.js section.app,section.app{background:#e9f2fb}
+.app{color:#1b2340;padding-block:clamp(70px,9vw,130px)}
+.app .med{color:#b0590a}
+.app .desc,.app .soft{color:#4a5272}
+.apphead{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,80px);align-items:end}
+.app h2.big{font-size:clamp(76px,10vw,150px)}
+.app .lead{font-size:clamp(19px,1.6vw,22px);max-width:34ch;margin-top:6px}
+.app .tally b{color:#d9466a}
+.app .tally span{color:#4a5272}
+.app h3{font-size:clamp(40px,4.4vw,60px);margin-bottom:10px}
+.phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px;padding:0;list-style:none}
+.phases li{background:#fff;border-radius:16px;padding:18px 18px 20px;box-shadow:0 1px 0 #fff inset,0 10px 24px rgba(27,35,64,.08);border-top:6px solid var(--c)}
+.phases b{display:block;font-family:Karantina,sans-serif;font-size:34px;line-height:1;margin-bottom:4px}
+.phases small{display:block;color:#b0590a;font-weight:700;font-size:14px;margin-bottom:8px}
+.phases p{color:#4a5272;font-size:15px;line-height:1.5}
+.block{margin-top:clamp(60px,7vw,100px)}
+.pairs{display:grid;gap:28px;margin-top:22px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) minmax(0,.9fr);gap:clamp(14px,2.4vw,32px);align-items:center;background:#fff;border-radius:20px;padding:clamp(14px,2vw,24px);box-shadow:0 12px 30px rgba(27,35,64,.08)}
+.pair figure{margin:0;display:flex;justify-content:center}
+.pair img{max-height:340px;width:auto;border-radius:10px}
+.pair .sk img{transform:rotate(-1.5deg);box-shadow:0 8px 18px rgba(0,0,0,.12)}
+.arrow{font-size:34px;color:#d9466a;line-height:1}
+.pair h4{font-family:Karantina,sans-serif;font-size:36px;line-height:1;margin:0 0 6px}
+.pair p{color:#4a5272;font-size:15px;line-height:1.55}
+.phone img{border:7px solid #1b2340;border-radius:26px;box-shadow:0 14px 28px rgba(27,35,64,.25)}
+.screens{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:22px;align-items:start}
+.screens figure{margin:0;grid-column:span 2}
+.screens figure.wide{grid-column:span 3}
+.screens img{width:100%;border-radius:14px;box-shadow:0 14px 30px rgba(27,35,64,.16)}
+.screens .phone img{border-radius:24px}
+.screens figcaption{margin-top:12px}
+.screens figcaption b{display:block;font-family:Karantina,sans-serif;font-size:30px;line-height:1}
+.screens figcaption span{color:#4a5272;font-size:15px}
+.reflect{margin-top:clamp(60px,7vw,100px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:end}
+.reflect blockquote{margin:0;font-family:Karantina,sans-serif;font-size:clamp(40px,4.6vw,66px);line-height:1;color:#1b2340;text-wrap:balance}
+.reflect blockquote::before{content:"”";color:#d9466a}
+.reflect cite{display:block;font-style:normal;color:#4a5272;font-size:15px;margin-top:10px;font-family:Assistant,sans-serif}
+.note{font-size:14px;color:#5b6382;max-width:52ch}
+
+/* closing */
+.close{padding-block:clamp(80px,10vw,150px) 40px;overflow:hidden}
+
+.close figure{margin:0}
+.close figure img{width:100%;border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.close .desc{font-size:clamp(18px,1.4vw,20px)}
+.tools{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:start}
+.tools .desc{margin-top:14px;font-size:clamp(18px,1.4vw,20px)}
+.toolgroups{display:grid;gap:28px}
+.toolgroups .med{margin-top:0}
+.toolset{display:flex;flex-wrap:wrap;gap:12px;margin:0;padding:0;list-style:none}
+.toolset li{white-space:nowrap;max-width:100%;font-family:Karantina,Assistant,sans-serif;font-weight:700;font-size:clamp(30px,3vw,42px);line-height:1;padding:14px 24px 12px;border-radius:18px;background:color-mix(in srgb,var(--ink) 7%,transparent);border:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.toolset li[lang=en]{font-family:Assistant,sans-serif;font-size:clamp(21px,2vw,26px);padding-block:16px}
+.outro{margin-top:clamp(80px,10vw,140px);padding-top:clamp(40px,5vw,70px);border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:32px;align-items:end}
+.outro h2{font-size:clamp(64px,9vw,140px)}
+.outro h2 span{color:var(--acc)}
+.outro p{color:var(--soft);font-size:clamp(18px,1.4vw,20px);max-width:36ch}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:13px 26px;min-height:48px;border-radius:99px;background:var(--acc);color:#1c1206;font-weight:700;text-decoration:none;white-space:nowrap;transition:transform .2s var(--ease)}
+.cta:hover{transform:translateY(-2px)}
+footer{margin-top:70px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--soft);font-size:14px}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1100px);max-height:94svh;color:var(--ink)}
+dialog::backdrop{background:rgba(8,6,12,.9)}
+dialog img{max-height:84svh;max-width:100%;width:auto;height:auto;margin:0 auto;border-radius:4px}
+dialog .cap{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:12px}
+dialog .cap b{font-family:Karantina,sans-serif;font-size:36px;font-weight:700}
+dialog button{font:600 16px Assistant,sans-serif;color:var(--ink);background:transparent;border:1px solid color-mix(in srgb,var(--ink) 40%,transparent);border-radius:99px;padding:10px 20px;min-height:44px;cursor:pointer}
+
+@media(max-width:900px){
+.hero .wrap,.about .wrap,.feat .wrap,.split .wrap,.tools,.peak .wrap,.outro,.apphead,.reflect{grid-template-columns:minmax(0,1fr)}
+.phases{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pair{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+.pair>div{grid-column:1/-1}
+.screens{grid-template-columns:repeat(2,minmax(0,1fr))}
+.screens figure,.screens figure.wide{grid-column:span 1}
+.screens figure.wide{grid-column:1/-1}
+.print{width:min(78%,340px);margin-top:10px}
+.split.flip{padding-top:clamp(20px,4vw,40px)}
+.split.flip figure{order:-1}
+.feat figure{width:min(100%,460px)}
+.peak .wrap{text-align:center;justify-items:center}
+.peak .desc{margin-inline:auto}
+.disc{width:min(78vw,46svh)}
+.c1{left:6%;top:56%}.c5{display:none}
+}
+@media(max-width:759px){
+html.js .pan{height:auto}
+html.js .pan .stage{position:relative;height:auto;padding-block:0 40px}
+.track{flex-direction:column;width:auto;transform:none!important;gap:56px}
+.card img{height:auto;width:100%}
+.bar nav{gap:14px}.bar nav a{font-size:15px}
+html.js .pin{height:auto}html.js .pin .stage{position:relative;height:auto;min-height:0}
+html.js .feat figure img{transform:none;clip-path:none}
+.phases{grid-template-columns:minmax(0,1fr)}
+.pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pair .arrow{display:none}
+.pair img{max-height:260px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="prog" aria-hidden="true"></div>
+<header class="bar">
+  <a class="logo" href="#top">אביב</a>
+  <nav aria-label="ניווט ראשי">
+    <a href="#works">עבודות</a>
+    <a href="#design">עיצוב</a>
+    <a href="#tools">כלים</a>
+    <a href="#about">עליי</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="top" data-act="flow" data-bg="#120e1b" style="--sbg:#120e1b">
+  <i class="chip c1" data-rate="-1.6" aria-hidden="true"></i>
+  <i class="chip c2" data-rate="1.2" aria-hidden="true"></i>
+  <i class="chip c3" data-rate="-.9" aria-hidden="true"></i>
+  <i class="chip c4" data-rate="1.8" aria-hidden="true"></i>
+  <i class="chip c5" data-rate="-2.2" aria-hidden="true"></i>
+  <div class="wrap">
+    <div>
+      <h1>אביב<span>.</span></h1>
+      <p class="lede">איור וציור. דמויות עם אופי, צבע נועז וטקסטורה שאפשר כמעט לגעת בה. מחפשת את הצעד הבא שלי בעיצוב גרפי.</p>
+      <ul class="tech" aria-label="טכניקות">
+        <li>צבעי מים</li><li>דיו</li><li>אקריליק</li><li>פסטל שמן</li><li>טושים</li><li>עיפרון</li>
+      </ul>
+    </div>
+    <img class="print" data-rate="-.7" src="img/aviv.jpg" width="736" height="800" alt="דיוקן של אביב, מודפס על נייר עם שוליים קרועים">
+  </div>
+</section>
+
+<section class="about" id="about" data-act="flow" data-bg="#150f20" style="--sbg:#150f20">
+  <div class="wrap">
+    <div>
+      <h2>קו, צבע וסיפור קטן בכל דף</h2>
+    </div>
+    <div>
+      <p>אני עובדת בין טכניקות ועוברת בקלות מקו דיו מדויק לכתם צבע חופשי. מה שמחבר את העבודות הוא דמויות עם נוכחות, פלטה אמיצה ותשומת לב לטקסטורה.</p>
+      <p>אני מביאה את השפה הזו לעולם העיצוב הגרפי והרשתות: תמונות שעוצרות את הגלילה.</p>
+      <div class="tally">
+        <div><b>8</b><span>ציורים ואיורים</span></div>
+        <div><b>6</b><span>טכניקות וחומרים</span></div>
+        <div><b>1</b><span>פרויקט עיצוב אפליקציה</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pin feat" id="works" data-act="pin" data-bg="#1e1029" style="--sbg:#1e1029">
+  <div class="stage">
+    <div class="wrap">
+      <figure><img class="zoomable" src="img/work1.jpg" width="1193" height="1600" alt="דמות בשמלה כתומה ושיער ורוד, מוקפת קווי דיו שחורים וזורמים" data-title="שיער של רוח"></figure>
+      <div>
+        <h2 class="big">שיער של רוח</h2>
+        <p class="med">דיו וצבעי מים על נייר</p>
+        <p class="desc">קווי דיו צפופים זורמים סביב הדמות כמו רוח, ובמרכז שלהם כתם צבע רטוב וחם. הניגוד בין הקו הגרפי המדויק לבין הצבע שבורח ממנו הוא לב העבודה.</p>
+        <blockquote>ממשטח של קווים בשחור לבן נולדת דמות צבעונית אחת, כמו כותרת על רקע שקט.</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="railwrap" data-act="flow" data-bg="#0d1726" style="--sbg:#0d1726">
+  <div class="wrap railhead">
+    <h2>ארבעה עולמות</h2>
+    <p>מבד מצויר ועד נייר שחור, מצבעי מים ועד פסטל שמן. כל עבודה בוחרת את החומר שמתאים לסיפור שלה.</p>
+  </div>
+</section>
+<section class="pan" id="rail" data-act="pin" data-bg="#0d1726" style="--sbg:#0d1726">
+  <div class="stage">
+    <div class="track">
+      <figure class="card">
+        <img class="zoomable" src="img/work2.jpg" width="1200" height="1600" alt="ענף סחלב עם שלושה פרחים ורודים מול ים טורקיז, צוק חום וחוף עם מרקם גבישי" data-title="סחלב">
+        <figcaption><h3>סחלב</h3><p class="med">אקריליק וחומרי מרקם על בד</p><p class="desc">ענף סחלב ורוד עולה מול חוף: ים טורקיז, צוק חום ושמיים ורודים. קצף הגלים עשוי מרקם גבישי נוצץ שנותן לבד עומק שמזמין לגעת.</p></figcaption>
+      </figure>
+      <figure class="card">
+        <img class="zoomable" src="img/work3.jpg" width="1600" height="1208" alt="עצים לבנים שענפיהם מסתיימים בעיגולים צבעוניים על רקע שחור מנוקד" data-title="יער של כוכבים">
+        <figcaption><h3>יער של כוכבים</h3><p class="med">פסטל שמן על נייר שחור</p><p class="desc">עצים של אור צומחים מתוך חלל שחור, וכל ענף נגמר בכוכב. קומפוזיציה צפופה וצבעונית שנקודות לבנות קטנות מחזיקות יחד.</p></figcaption>
+      </figure>
+      <figure class="card">
+        <img class="zoomable" src="img/work4.jpg" width="1209" height="1600" alt="פרה חומה ולבנה מקרבת את האף אל הצופה באחו ירוק עם פרחים" data-title="פנים אל פנים">
+        <figcaption><h3>פנים אל פנים</h3><p class="med">צבעי מים על נייר</p><p class="desc">פרה סקרנית מתקרבת אל העדשה. פרספקטיבה של עדשה רחבה מגדילה את האף ומקטינה את הגוף, ויוצרת רגע מצחיק שמרגיש כמו צילום מהטלפון.</p></figcaption>
+      </figure>
+      <figure class="card">
+        <img class="zoomable" src="img/work5.jpg" width="1194" height="1600" alt="שמש לבנה ורודה שוקעת בים כהה מתחת לשמיים זרועי כוכבים" data-title="שקיעה בין הכוכבים">
+        <figcaption><h3>שקיעה בין הכוכבים</h3><p class="med">אקריליק על בד</p><p class="desc">השמש שוקעת אל ים כהה ומעליה שמיים של גלקסיה. מעברי צבע רכים מלבן לוורוד ולכחול עמוק, והשתקפות שנשברת בגלים.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="split" data-act="flow" data-bg="#1a1022" style="--sbg:#1a1022">
+  <div class="wrap">
+    <figure><img class="zoomable tilt" src="img/work6.jpg" width="1193" height="1600" alt="פרח צהוב גדול עם מרכז ספירלי ורוד מול שמיים כהים מלאי בועות" data-title="פרח בלילה של בועות"></figure>
+    <div>
+      <h2>פרח בלילה של בועות</h2>
+      <p class="med">טושים ועט ג'ל על נייר</p>
+      <p class="desc">פרח צהוב ענק מול לילה מלא בועות. שכבות של קווים, נקודות וסלסולים בונות טקסטורה עשירה, כמעט כמו רקמה, וכל בועה משקפת צבעים משלה.</p>
+    </div>
+  </div>
+</section>
+
+<section class="split flip" data-act="flow" data-bg="#0e1a14" style="--sbg:#0e1a14">
+  <div class="wrap">
+    <div>
+      <h2>ריקוד באחו</h2>
+      <p class="med">צבעי מים ודיו על נייר</p>
+      <p class="desc">דמות רוקדת בתוך יער של פרחים, פרפרים וחלל כוכבים. גוף אמיתי, צבע חופשי ושמחה שממלאת את כל הדף.</p>
+    </div>
+    <figure><img class="zoomable" src="img/work8.jpg" width="1203" height="1600" alt="דמות רוקדת בביקיני בין פרחים ענקיים, פרפרים ושמיים של כוכבים" data-title="ריקוד באחו"></figure>
+  </div>
+</section>
+
+<section class="peak" data-act="pin" data-bg="#120e1b" style="--sbg:#120e1b">
+  <div class="stage">
+    <div class="paper" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="disc"><img class="zoomable" src="img/work7.jpg" width="1600" height="1184" alt="דיוקן בעיפרון של נערה עם אוזני חתול ושפם מסולסל" data-title="פילטר"></div>
+      <div class="txt">
+        <h2 class="big">פילטר, מצויר ביד</h2>
+        <p class="med">עיפרון על נייר</p>
+        <p class="desc">אוזני חתול ושפם מסולסל, כמו פילטר מהרשתות, רק בעיפרון. הצללה עדינה, מבט ישיר וחיוך של רגע לא מתוכנן. החיבור בין שפת הרשת לבין עבודת יד הוא בדיוק המקום שבו אני רוצה לעבוד.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="app" id="design" data-act="flow" data-bg="#120e1b">
+  <div class="wrap">
+    <div class="apphead">
+      <div>
+        <h2 class="big">כאן זה לא אמריקה</h2>
+        <p class="med">פרויקט גמר במגמת אומנות העיצוב, עבודה זוגית עם יובל טנא</p>
+        <p class="lead">אפליקציה שעוזרת לילדים בני 3 עד 7 לשמור על קשר יומיומי עם הורה שמשרת במילואים, גם כשהוא לא זמין לשיחה.</p>
+      </div>
+      <div>
+        <p class="desc">מאז אוקטובר 2023 עשרות אלפי משפחות חוות גיוסי מילואים חוזרים וממושכים, וילדים צעירים חווים ניתוק ממושך מאחד ההורים. שאלת המחקר: כיצד נוכל לחזק את הקשר היומיומי בין ילדי המילואימניקים להורה המגויס, לצורך חיזוק החוסן המשפחתי?</p>
+        <p class="desc" style="margin-top:12px">התהליך כלל סקירת ספרות, סקר הורים, ראיונות עומק עם אמהות, ומחקר הומאז' על המאייר ירמי פינקוס שהשפיע על השפה החזותית: צבעונית, חמה ונגישה לילדים.</p>
+        <div class="tally">
+          <div><b>24</b><span>הורים השתתפו בסקר</span></div>
+          <div><b>3-7</b><span>גילאי קהל היעד</span></div>
+          <div><b>14</b><span>פיצ'רים נבחרו לאפליקציה</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>התגלית: הכלי צריך להשתנות לאורך המילואים</h3>
+      <p class="desc">בשבועות הראשונים הילדים מתגעגעים ושואלים על ההורה, ואחרי זמן מה הם מתרגלים ולפעמים כבר לא רוצים לדבר בטלפון. לכן כל שלב מקבל כלים משלו.</p>
+      <ul class="phases">
+        <li style="--c:#f6a823"><b>שבוע ראשון</b><small>הסתגלות</small><p>טקס שינה, רגעי בוקר, חיבוק דיגיטלי וספירה לאחור.</p></li>
+        <li style="--c:#4fb3e8"><b>שבועות 2 עד 4</b><small>תקשורת פעילה</small><p>יומן משותף, משחקים בבנייה משותפת וגלגל רגשות.</p></li>
+        <li style="--c:#9b7be0"><b>חודש שני והלאה</b><small>שלב השחיקה</small><p>ציד מטמון ביתי, חדר משותף דיגיטלי ואלבום זיכרונות.</p></li>
+        <li style="--c:#d9466a"><b>שבוע לפני החזרה</b><small>הכנה</small><p>ספירה לאחור משחקית ותכנון משימות משפחתיות.</p></li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h3>מסקיצה למסך</h3>
+      <div class="pairs">
+        <div class="pair">
+          <figure class="sk"><img class="zoomable" src="img/app/s-family.jpg" width="1050" height="1400" alt="סקיצה בעיפרון של מסך משחק משפחתי" data-title="זמן משפחתי: סקיצה"></figure>
+          <span class="arrow" aria-hidden="true">←</span>
+          <figure class="phone"><img class="zoomable" src="img/app/family.jpg" width="572" height="1024" alt="מסך זמן משפחתי עם כפתורי דמקה, שחמט, קוביות וקלפים" data-title="זמן משפחתי"></figure>
+          <div><h4>זמן משפחתי</h4><p>שגרת המשחק של אחר הצהריים ממשיכה גם מרחוק: דמקה, שחמט, קוביות וקלפים, להורה ולילד יחד.</p></div>
+        </div>
+        <div class="pair">
+          <figure class="sk"><img class="zoomable" src="img/app/s-flame.jpg" width="1050" height="1400" alt="סקיצה של דמות להבה עם המספר 72" data-title="רצף דיבור: סקיצה"></figure>
+          <span class="arrow" aria-hidden="true">←</span>
+          <figure><img class="zoomable" src="img/app/flame.jpg" width="456" height="247" alt="ארבעה מסכים של דמות להבה שגדלה לפי מספר ימי הקשר ומתקררת כשהרצף בסכנה" data-title="רצף דיבור"></figure>
+          <div><h4>רצף דיבור</h4><p>דמות להבה שגדלה עם כל יום של קשר ומתקררת כשהרצף בסכנה. כך שמירת הקשר הופכת להרגל מהנה.</p></div>
+        </div>
+        <div class="pair">
+          <figure class="sk"><img class="zoomable" src="img/app/s-night.jpg" width="1400" height="1050" alt="סקיצה בעיפרון של מסך ליל מנוחה עם ירח" data-title="ליל מנוחה: סקיצה"></figure>
+          <span class="arrow" aria-hidden="true">←</span>
+          <figure><img class="zoomable" src="img/app/night.jpg" width="1400" height="764" alt="מסך ליל מנוחה על רקע שמיים כהים עם ירח" data-title="ליל מנוחה"></figure>
+          <div><h4>ליל מנוחה</h4><p>טקס לילה טוב בקול של ההורה: סיפורים והודעות שהוקלטו מראש, כדי שטקס השינה המוכר יישמר.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>מסכים נבחרים</h3>
+      <div class="screens">
+        <figure class="phone"><img class="zoomable" src="img/app/story.jpg" width="572" height="1024" alt="מסך הסיפור שלנו עם ספר פתוח וכפתורי הקלטה, ציור וכתיבה" data-title="הסיפור שלנו"><figcaption><b>הסיפור שלנו</b><span>ההורה והילד ממשיכים יחד את אותו סיפור, בהקלטה, בציור או בכתיבה.</span></figcaption></figure>
+        <figure class="phone"><img class="zoomable" src="img/app/letter2.jpg" width="572" height="1024" alt="מסך מעטפה סגורה עם הכיתוב מכתב מאבא" data-title="מכתב מאבא"><figcaption><b>מכתב מאבא</b><span>מכתב אישי שאפשר לפתוח שוב ושוב, משהו לשמור קרוב ללב.</span></figcaption></figure>
+        <figure class="phone"><img class="zoomable" src="img/app/letter.jpg" width="572" height="1024" alt="מכתב פתוח: ילד שלי האהוב, אני תמיד איתך. אוהב, אבא" data-title="מכתב מאבא, פתוח"><figcaption><b>והמכתב נפתח</b><span>מילים קצרות בכתב יד, על רקע רך של עננים.</span></figcaption></figure>
+        <figure class="wide"><img class="zoomable" src="img/app/calendar.jpg" width="1024" height="572" alt="לוח שנה של ינואר 2026 עם סימון חופשה ויום חזרה מהמילואים" data-title="ספירה לאחור"><figcaption><b>ספירה לאחור</b><span>לוח חודשי שמסמן את החופשה ואת יום החזרה, כדי שזמן מופשט יהיה מוחשי.</span></figcaption></figure>
+        <figure class="wide"><img class="zoomable" src="img/app/morning.jpg" width="1024" height="559" alt="מסך בוקר אור עם שמש מחייכת ושמיים בהירים" data-title="בוקר אור"><figcaption><b>בוקר אור</b><span>הודעת בוקר טוב מההורה, ברגע ההתעוררות.</span></figcaption></figure>
+        <figure class="wide"><img class="zoomable" src="img/app/video.jpg" width="1024" height="572" alt="מסך סרטונים עם וילונות תיאטרון אדומים וכפתורי הקלטה ותגובה" data-title="במה לסרטונים"><figcaption><b>במה לסרטונים</b><span>וילונות תיאטרון אדומים לצפייה ולשליחה של סרטונים, כל אחד בזמן שלו.</span></figcaption></figure>
+        <figure class="wide"><img class="zoomable" src="img/app/together.jpg" width="1024" height="559" alt="מסך ציור משותף בין ילד לאבא" data-title="ציור משותף"><figcaption><b>ציור משותף</b><span>לוח ציור שההורה והילד מציירים עליו יחד ושולחים זה לזה.</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="reflect">
+      <blockquote>למדתי על עצמי שאני יכולה להתגבר על אתגרים משמעותיים, למשל אני ביישנית והצלחתי לערוך מספר ריאיונות עם האמהות.<cite>אביב, מתוך הרפלקציה בספר הפרויקט</cite></blockquote>
+      <p class="note">הסקיצות צוירו ביד, והדמיות המסכים הופקו מהן בעזרת Gemini, כפי שמופיע בגילוי הנאות בספר הפרויקט.</p>
+    </div>
+  </div>
+</section>
+
+<section class="close" id="tools" data-act="flow" data-bg="#161022" style="--sbg:#161022">
+  <div class="wrap">
+    <div class="tools">
+      <div>
+        <h2>כלים ורשתות</h2>
+        <p class="desc">מהדף ועד המסך: הכלים שאני עובדת איתם והרשתות שאני מכירה מבפנים.</p>
+      </div>
+      <div class="toolgroups">
+        <div>
+          <p class="med">כלי עיצוב</p>
+          <ul class="toolset">
+            <li lang="en" dir="ltr">Adobe Illustrator</li>
+            <li lang="en" dir="ltr">Canva</li>
+            <li>עיצוב בעזרת בינה מלאכותית</li>
+          </ul>
+        </div>
+        <div>
+          <p class="med">רשתות חברתיות</p>
+          <ul class="toolset">
+            <li lang="en" dir="ltr">Instagram</li>
+            <li lang="en" dir="ltr">TikTok</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="outro">
+      <h2>בואו ניצור משהו יחד<span>.</span></h2>
+      <div>
+        <p>אשמח לשמוע על משרות והזדמנויות בעיצוב גרפי, איור ותוכן לרשתות.</p>
+        <a class="cta" href="#works">לעבודות</a>
+      </div>
+    </div>
+    <footer><span>© 2026 אביב</span><span>ציור, איור ועיצוב</span></footer>
+  </div>
+</section>
+</main>
+
+<dialog id="lb" aria-label="תצוגה מוגדלת">
+  <img src="" alt="">
+  <div class="cap"><b></b><button type="button">סגירה</button></div>
+</dialog>
+
+<script>
+{
+const root=document.documentElement;
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const acts=[...document.querySelectorAll('[data-act]')];
+const par=[...document.querySelectorAll('[data-rate]')];
+const bar=document.querySelector('.prog');
+const pan=document.getElementById('rail');
+const track=pan.querySelector('.track');
+const peak=document.querySelector('.peak');
+const paper=peak.querySelector('.paper');
+const disc=peak.querySelector('.disc');
+const ptxt=peak.querySelector('.txt');
+const wide=matchMedia('(min-width:760px)');
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const cols=acts.map(a=>hex(a.dataset.bg));
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+let travel=0,queued=false;
+
+function layout(){
+  if(rm)return;
+  if(wide.matches){
+    pan.style.height='';
+    travel=Math.max(0,track.scrollWidth-innerWidth);
+    pan.style.height=(travel+innerHeight*1.1)+'px';
+  }else{travel=0;pan.style.height='';track.style.transform='';}
+  frame();
+}
+
+function frame(){
+  queued=false;
+  const vh=innerHeight,mid=vh*.5;
+  for(const a of acts){
+    const r=a.getBoundingClientRect();
+    let p=a.dataset.act==='pin'&&r.height>vh+2?-r.top/(r.height-vh):(vh-r.top)/(r.height+vh);
+    p=clamp(p);a._p=p;a._r=r;
+    a.style.setProperty('--p',p.toFixed(4));
+  }
+  for(const el of par){
+    const p=el.closest('[data-act]')._p;
+    el.style.translate='0 '+((+el.dataset.rate)*(p-.5)*100).toFixed(1)+'px';
+  }
+  if(travel)track.style.transform='translateX('+(pan._p*travel).toFixed(1)+'px)';
+  /* drift the page ground between act colours */
+  let i=acts.findIndex(a=>a._r.top<=mid&&a._r.bottom>mid);
+  if(i<0)i=mid<acts[0]._r.top?0:acts.length-1;
+  let c=cols[i];
+  const nx=cols[i+1];
+  if(nx){const t=clamp((mid-(acts[i]._r.bottom-vh*.45))/(vh*.45));c=c.map((v,k)=>Math.round(v+(nx[k]-v)*t));}
+  document.body.style.background='rgb('+c.join(',')+')';
+  root.style.setProperty('--bg','rgb('+c.join(',')+')');
+  /* iris: the round paper of the drawing opens to fill the screen */
+  const sr=peak.querySelector('.stage').getBoundingClientRect();
+  const dr=disc.getBoundingClientRect();
+  const cx=dr.left+dr.width/2-sr.left,cy=dr.top+dr.height/2-sr.top;
+  const far=Math.hypot(Math.max(cx,sr.width-cx),Math.max(cy,sr.height-cy));
+  const r0=dr.width/2+10;
+  const rad=r0+(far-r0)*clamp((peak._p-.12)/.45);
+  paper.style.clipPath='circle('+rad.toFixed(1)+'px at '+cx.toFixed(1)+'px '+cy.toFixed(1)+'px)';
+  const tr=ptxt.getBoundingClientRect();
+  const tx=tr.left+tr.width/2-sr.left,ty=tr.top+tr.height/2-sr.top;
+  peak.classList.toggle('lit',rad>Math.hypot(tx-cx,ty-cy)+tr.width*.25);
+  const max=document.documentElement.scrollHeight-vh;
+  bar.style.transform='scaleX('+(max>0?scrollY/max:0).toFixed(4)+')';
+}
+const ask=()=>{if(!queued){queued=true;requestAnimationFrame(frame);}};
+
+if(!rm){
+  root.classList.add('js');
+  addEventListener('scroll',ask,{passive:true});
+  addEventListener('resize',layout);
+  wide.addEventListener('change',layout);
+  addEventListener('load',layout);
+  document.fonts&&document.fonts.ready.then(layout);
+  layout();
+}else{
+  addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(max>0?scrollY/max:0)+')';},{passive:true});
+}
+
+/* gentle tilt on fine pointers */
+if(!rm&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+  for(const el of document.querySelectorAll('.tilt')){
+    el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(900px) rotateY('+(x*7).toFixed(2)+'deg) rotateX('+(-y*7).toFixed(2)+'deg)';});
+    el.addEventListener('pointerleave',()=>{el.style.transform='';});
+  }
+}
+
+/* lightbox */
+const lb=document.getElementById('lb');
+const lbImg=lb.querySelector('img'),lbT=lb.querySelector('b');
+for(const im of document.querySelectorAll('.zoomable')){
+  im.tabIndex=0;im.setAttribute('role','button');
+  const open=()=>{lbImg.src=im.src;lbImg.alt=im.alt;lbT.textContent=im.dataset.title||'';lb.showModal();};
+  im.addEventListener('click',open);
+  im.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+}
+lb.querySelector('button').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close();});
+}
+</script>
+</body>
+</html>
