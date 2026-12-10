@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>אביב תיק עבודות</title>
-<meta name="claude:search" content="תיק עבודות אישי של מאיירת וציירת, בנוי כחוויית גלילה. שמונה עבודות בצבעי מים, אקריליק, פסטל שמן, טושים ועיפרון, כל אחת עם שם וטקסט קצר, פרויקט עיצוב אפליקציה לילדים עם סקיצות ומסכים, ורשימת כלים: Adobe Illustrator, Canva, עיצוב בעזרת בינה מלאכותית, Instagram ו-TikTok. רקע לילי שמשנה גוון תוך כדי גלילה, גלריה שזזה לרוחב ודיוקן בעיפרון שהדף שלו נפתח למסך מלא. Portfolio, gallery, scroll story.">
+<meta name="claude:search" content="תיק עבודות אישי של מאיירת וציירת, בנוי כחוויית גלילה. שמונה עבודות בצבעי מים, אקריליק, פסטל שמן, טושים ועיפרון, כל אחת עם שם וטקסט קצר, פרויקט עיצוב אפליקציה לילדים עם סקיצות ומסכים, עיצוב סמל וקטורי לפארק המחול בנס ציונה מהרישום ועד הגרסה הסופית, ורשימת כלים: Adobe Illustrator, Canva, עיצוב בעזרת בינה מלאכותית, Instagram ו-TikTok. רקע לילי שמשנה גוון תוך כדי גלילה, גלריה שזזה לרוחב ודיוקן בעיפרון שהדף שלו נפתח למסך מלא. Portfolio, gallery, scroll story.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
@@ -155,6 +155,41 @@ html.js section.app,section.app{background:#e9f2fb}
 .reflect cite{display:block;font-style:normal;color:#4a5272;font-size:15px;margin-top:10px;font-family:Assistant,sans-serif}
 .note{font-size:14px;color:#5b6382;max-width:52ch}
 
+/* symbol project: white paper and the park's sky blue */
+html.js section.sym,section.sym{background:#fff}
+.sym{color:#13233a;padding-block:clamp(70px,9vw,130px);border-top:1px solid #dbe6f0}
+.sym .med{color:#0b7fbf}
+.sym .desc{color:#4a5872}
+.symhead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center}
+.sym h2.big{font-size:clamp(76px,10vw,150px)}
+.sym .lead{font-size:clamp(19px,1.6vw,22px);max-width:34ch;margin:6px 0 14px}
+.sym h3{font-size:clamp(40px,4.4vw,60px);margin-bottom:10px}
+.symhero{margin:0;justify-self:center;width:min(100%,430px)}
+.symhero img{width:100%}
+.stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.stories div{border-radius:18px;padding:22px 24px;background:#f1f8fd;border-top:6px solid #1aa3e6}
+.stories div+div{border-top-color:#f6a823;background:#fdf7ee}
+.stories b{display:block;font-family:Karantina,sans-serif;font-size:36px;line-height:1;margin-bottom:8px}
+.stories p{color:#4a5872;font-size:16px;line-height:1.6}
+.stages{display:grid;gap:clamp(28px,4vw,48px);margin-top:26px}
+.stage2{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,2fr);gap:clamp(16px,3vw,40px);align-items:center}
+.stage2 b{display:block;font-family:Karantina,sans-serif;font-size:44px;line-height:1;color:#0b7fbf}
+.stage2 small{display:block;font-weight:700;font-size:14px;margin:4px 0 8px}
+.stage2 p{color:#4a5872;font-size:15px;line-height:1.55}
+.strip{display:flex;gap:clamp(10px,1.6vw,20px);align-items:center;justify-content:flex-start}
+.strip figure{margin:0;flex:1 1 0}
+.strip img{width:100%;border-radius:10px;box-shadow:0 10px 24px rgba(19,35,58,.12)}
+.strip .arrow{flex:none;color:#1aa3e6}
+.strip .vec img{box-shadow:none;border:1px solid #e2ebf3}
+.finals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:26px;align-items:end}
+.finals figure{margin:0;text-align:center}
+.finals img{width:100%;max-height:340px;object-fit:contain}
+.finals figcaption{margin-top:10px;font-size:15px;color:#4a5872}
+.finals .chosen figcaption{color:#0b7fbf;font-weight:700}
+.sym blockquote{margin:clamp(40px,5vw,70px) 0 0;font-family:Karantina,sans-serif;font-size:clamp(36px,4vw,58px);line-height:1.02;max-width:26ch;text-wrap:balance}
+.sym blockquote::before{content:"”";color:#1aa3e6}
+.sym cite{display:block;font-style:normal;color:#4a5872;font-size:15px;margin-top:10px;font-family:Assistant,sans-serif}
+
 /* closing */
 .close{padding-block:clamp(80px,10vw,150px) 40px;overflow:hidden}
 
@@ -168,7 +203,8 @@ html.js section.app,section.app{background:#e9f2fb}
 .toolset{display:flex;flex-wrap:wrap;gap:12px;margin:0;padding:0;list-style:none}
 .toolset li{white-space:nowrap;max-width:100%;font-family:Karantina,Assistant,sans-serif;font-weight:700;font-size:clamp(30px,3vw,42px);line-height:1;padding:14px 24px 12px;border-radius:18px;background:color-mix(in srgb,var(--ink) 7%,transparent);border:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
 .toolset li[lang=en]{font-family:Assistant,sans-serif;font-size:clamp(21px,2vw,26px);padding-block:16px}
-.outro{margin-top:clamp(80px,10vw,140px);padding-top:clamp(40px,5vw,70px);border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:32px;align-items:end}
+.toolsec{padding-block:clamp(40px,6vw,90px)}
+.outro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:32px;align-items:end}
 .outro h2{font-size:clamp(64px,9vw,140px)}
 .outro h2 span{color:var(--acc)}
 .outro p{color:var(--soft);font-size:clamp(18px,1.4vw,20px);max-width:36ch}
@@ -185,7 +221,8 @@ dialog .cap b{font-family:Karantina,sans-serif;font-size:36px;font-weight:700}
 dialog button{font:600 16px Assistant,sans-serif;color:var(--ink);background:transparent;border:1px solid color-mix(in srgb,var(--ink) 40%,transparent);border-radius:99px;padding:10px 20px;min-height:44px;cursor:pointer}
 
 @media(max-width:900px){
-.hero .wrap,.about .wrap,.feat .wrap,.split .wrap,.tools,.peak .wrap,.outro,.apphead,.reflect{grid-template-columns:minmax(0,1fr)}
+.hero .wrap,.about .wrap,.feat .wrap,.split .wrap,.tools,.peak .wrap,.outro,.apphead,.reflect,.symhead,.stage2{grid-template-columns:minmax(0,1fr)}
+.symhero{order:-1;width:min(80%,360px)}
 .phases{grid-template-columns:repeat(2,minmax(0,1fr))}
 .pair{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
 .pair>div{grid-column:1/-1}
@@ -212,6 +249,9 @@ html.js .feat figure img{transform:none;clip-path:none}
 .phases{grid-template-columns:minmax(0,1fr)}
 .pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .pair .arrow{display:none}
+.stories{grid-template-columns:minmax(0,1fr)}
+.strip{gap:10px}.strip .arrow{display:none}
+.finals{grid-template-columns:repeat(2,minmax(0,1fr))}.finals .chosen{grid-column:1/-1;order:-1}
 .pair img{max-height:260px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -222,10 +262,11 @@ html.js .feat figure img{transform:none;clip-path:none}
 <header class="bar">
   <a class="logo" href="#top">אביב</a>
   <nav aria-label="ניווט ראשי">
-    <a href="#works">עבודות</a>
-    <a href="#design">עיצוב</a>
     <a href="#tools">כלים</a>
     <a href="#about">עליי</a>
+    <a href="#works">עבודות</a>
+    <a href="#design">אפליקציה</a>
+    <a href="#symbol">סמל</a>
   </nav>
 </header>
 
@@ -248,18 +289,46 @@ html.js .feat figure img{transform:none;clip-path:none}
   </div>
 </section>
 
+<section class="toolsec" id="tools" data-act="flow" data-bg="#140f1e" style="--sbg:#140f1e">
+  <div class="wrap">
+    <div class="tools">
+      <div>
+        <h2>כלים ורשתות</h2>
+        <p class="desc">מהדף ועד המסך: הכלים שאני עובדת איתם והרשתות שאני מכירה מבפנים.</p>
+      </div>
+      <div class="toolgroups">
+        <div>
+          <p class="med">כלי עיצוב</p>
+          <ul class="toolset">
+            <li lang="en" dir="ltr">Adobe Illustrator</li>
+            <li lang="en" dir="ltr">Canva</li>
+            <li>עיצוב בעזרת בינה מלאכותית</li>
+          </ul>
+        </div>
+        <div>
+          <p class="med">רשתות חברתיות</p>
+          <ul class="toolset">
+            <li lang="en" dir="ltr">Instagram</li>
+            <li lang="en" dir="ltr">TikTok</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="about" id="about" data-act="flow" data-bg="#150f20" style="--sbg:#150f20">
   <div class="wrap">
     <div>
       <h2>קו, צבע וסיפור קטן בכל דף</h2>
     </div>
     <div>
-      <p>אני עובדת בין טכניקות ועוברת בקלות מקו דיו מדויק לכתם צבע חופשי. מה שמחבר את העבודות הוא דמויות עם נוכחות, פלטה אמיצה ותשומת לב לטקסטורה.</p>
-      <p>אני מביאה את השפה הזו לעולם העיצוב הגרפי והרשתות: תמונות שעוצרות את הגלילה.</p>
+      <p>אני עוברת בין טכניקות מגוונות מקו דיו מדויק לכתם צבע חופשי. מה שמחבר את העבודות הוא דמויות עם נוכחות, פלטה צבעונית ותשומת לב לטקסטורה.</p>
+      <p>אני מביאה את השפה הזו לעולם העיצוב הגרפי והרשתות.</p>
       <div class="tally">
         <div><b>8</b><span>ציורים ואיורים</span></div>
         <div><b>6</b><span>טכניקות וחומרים</span></div>
-        <div><b>1</b><span>פרויקט עיצוב אפליקציה</span></div>
+        <div><b>2</b><span>פרויקטים בעיצוב גרפי</span></div>
       </div>
     </div>
   </div>
@@ -273,7 +342,7 @@ html.js .feat figure img{transform:none;clip-path:none}
         <h2 class="big">שיער של רוח</h2>
         <p class="med">דיו וצבעי מים על נייר</p>
         <p class="desc">קווי דיו צפופים זורמים סביב הדמות כמו רוח, ובמרכז שלהם כתם צבע רטוב וחם. הניגוד בין הקו הגרפי המדויק לבין הצבע שבורח ממנו הוא לב העבודה.</p>
-        <blockquote>ממשטח של קווים בשחור לבן נולדת דמות צבעונית אחת, כמו כותרת על רקע שקט.</blockquote>
+        <blockquote>ממשטח של קווים בשחור לבן נולדת דמות צבעונית אחת.</blockquote>
       </div>
     </div>
   </div>
@@ -282,7 +351,7 @@ html.js .feat figure img{transform:none;clip-path:none}
 <section class="railwrap" data-act="flow" data-bg="#0d1726" style="--sbg:#0d1726">
   <div class="wrap railhead">
     <h2>ארבעה עולמות</h2>
-    <p>מבד מצויר ועד נייר שחור, מצבעי מים ועד פסטל שמן. כל עבודה בוחרת את החומר שמתאים לסיפור שלה.</p>
+    <p>מבד מצויר ועד נייר שחור, מצבעי מים ועד פסטל שמן. לכל עבודה החומר שמתאים לסיפור שלה.</p>
   </div>
 </section>
 <section class="pan" id="rail" data-act="pin" data-bg="#0d1726" style="--sbg:#0d1726">
@@ -349,7 +418,7 @@ html.js .feat figure img{transform:none;clip-path:none}
     <div class="apphead">
       <div>
         <h2 class="big">כאן זה לא אמריקה</h2>
-        <p class="med">פרויקט גמר במגמת אומנות העיצוב, עבודה זוגית עם יובל טנא</p>
+        <p class="med">פרויקט גמר במגמת אומנות העיצוב</p>
         <p class="lead">אפליקציה שעוזרת לילדים בני 3 עד 7 לשמור על קשר יומיומי עם הורה שמשרת במילואים, גם כשהוא לא זמין לשיחה.</p>
       </div>
       <div>
@@ -418,31 +487,69 @@ html.js .feat figure img{transform:none;clip-path:none}
   </div>
 </section>
 
-<section class="close" id="tools" data-act="flow" data-bg="#161022" style="--sbg:#161022">
+<section class="sym" id="symbol" data-act="flow" data-bg="#161022">
   <div class="wrap">
-    <div class="tools">
+    <div class="symhead">
       <div>
-        <h2>כלים ורשתות</h2>
-        <p class="desc">מהדף ועד המסך: הכלים שאני עובדת איתם והרשתות שאני מכירה מבפנים.</p>
+        <h2 class="big">סמל לפארק המחול</h2>
+        <p class="med">מיני פרויקט במגמת אומנות העיצוב: עיצוב סמל וקטורי</p>
+        <p class="lead">סמל לפארק המחול בנס ציונה, שנועד להפוך אותו לנקודת המפגש של בני הנוער בעיר.</p>
+        <p class="desc">האתגר היה לשלב את מה שמאפיין את הפארק, מזרקות, פסלי סלע של רקדנים, גבעות דשא ושבילים, ולספר דרכם סיפור על מקום כיפי, מגוון ומזמין. הערכים שהסמל מקדם: קהילתיות ושייכות, חיבור לטבע ויציאה מהמסכים אל החוץ.</p>
       </div>
-      <div class="toolgroups">
-        <div>
-          <p class="med">כלי עיצוב</p>
-          <ul class="toolset">
-            <li lang="en" dir="ltr">Adobe Illustrator</li>
-            <li lang="en" dir="ltr">Canva</li>
-            <li>עיצוב בעזרת בינה מלאכותית</li>
-          </ul>
+      <figure class="symhero"><img class="zoomable" src="img/dance/final.jpg" width="888" height="1236" alt="סמל בצורת מעוין: מזרקה כחולה במרכז, שביל אפור, שני עצים וגבעה מושלגת, וסרט עם הכיתוב פארק המחול" data-title="סמל לפארק המחול"></figure>
+    </div>
+
+    <div class="block">
+      <h3>הסיפור המוכר והסיפור הנסתר</h3>
+      <div class="stories">
+        <div><b>המוכר</b><p>פארק שהוקם ב-2007, עם פסלי סלע בדמות רקדנים מפורסמים, מזרקות, בריכות נוי, גבעות דשא ושבילים, ומופעי מחול של חוגי העיר.</p></div>
+        <div><b>הנסתר</b><p>הזיכרונות שלי מהפארק: משחקים במזרקות בקיץ, מחבואים בין הפסלים, ימי הולדת משפחתיים, ומפגש הכלבים של השכונה בכל ערב.</p></div>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>מהרישום לווקטור</h3>
+      <div class="stages">
+        <div class="stage2">
+          <div><b>נביטה</b><small>רישום הייצוגים</small><p>המזרקה, העץ ופיקניק על הדשא: האלמנטים שמספרים את הפארק, ברישום ביד.</p></div>
+          <div class="strip">
+            <figure><img class="zoomable" src="img/dance/e-fountain.jpg" width="900" height="837" alt="רישום בדיו של מזרקה בבריכה עגולה" data-title="נביטה: מזרקה"></figure>
+            <figure><img class="zoomable" src="img/dance/e-tree.jpg" width="629" height="900" alt="רישום בדיו של עץ עם צמרת מוצללת" data-title="נביטה: עץ"></figure>
+            <figure><img class="zoomable" src="img/dance/e-picnic.jpg" width="675" height="900" alt="רישום בעיפרון של נערה יושבת על שמיכת פיקניק" data-title="נביטה: פיקניק"></figure>
+          </div>
         </div>
-        <div>
-          <p class="med">רשתות חברתיות</p>
-          <ul class="toolset">
-            <li lang="en" dir="ltr">Instagram</li>
-            <li lang="en" dir="ltr">TikTok</li>
-          </ul>
+        <div class="stage2">
+          <div><b>הנצה</b><small>סקיצות לקומפוזיציה</small><p>מעוין מול עיגול, מגן וסרט עם שם הפארק: חיפוש המסגרת שתחזיק את כל הסיפור.</p></div>
+          <div class="strip">
+            <figure><img class="zoomable" src="img/dance/k-diamonds.jpg" width="1100" height="825" alt="שתי סקיצות בעיפרון של סמל בצורת מעוין עם מזרקה ועצים" data-title="הנצה: סקיצות מעוין"></figure>
+            <figure><img class="zoomable" src="img/dance/k-circle.jpg" width="1100" height="825" alt="סקיצה בעיפרון של סמל עגול עם נערה על שמיכה ופרחים מסביב" data-title="הנצה: סקיצה עגולה"></figure>
+          </div>
+        </div>
+        <div class="stage2">
+          <div><b>פריחה</b><small>עיצוב וקטורי</small><p>מהסקיצה המתקדמת לגרסה הסופית: השמיים הכחולים הפכו לבריכה, ונוספו פרפרים ופרחים.</p></div>
+          <div class="strip">
+            <figure class="vec"><img class="zoomable" src="img/dance/d-sky.jpg" width="800" height="712" alt="גרסה מוקדמת של סמל עגול עם רקע כחול, מזרקה וסרט עם הכיתוב פארק המחול" data-title="פריחה: גרסה מוקדמת"></figure>
+            <span class="arrow" aria-hidden="true">←</span>
+            <figure class="vec"><img class="zoomable" src="img/dance/v-circle.jpg" width="900" height="801" alt="סמל עגול עם בריכה כחולה, מזרקה, פרפרים וסרט עם הכיתוב פארק המחול" data-title="פריחה: גרסה סופית"></figure>
+          </div>
         </div>
       </div>
     </div>
+
+    <div class="block">
+      <h3>שלוש גרסאות, סמל אחד</h3>
+      <div class="finals">
+        <figure><img class="zoomable" src="img/dance/v-circle.jpg" width="900" height="801" alt="סמל עגול עם בריכה כחולה ופרפרים" data-title="גרסה: הבריכה"><figcaption>הבריכה</figcaption></figure>
+        <figure class="chosen"><img class="zoomable" src="img/dance/final.jpg" width="888" height="1236" alt="הסמל הנבחר בצורת מעוין עם מזרקה, שביל ושני עצים" data-title="הסמל הנבחר"><figcaption>הסמל הנבחר</figcaption></figure>
+        <figure><img class="zoomable" src="img/dance/v-girl.jpg" width="900" height="815" alt="סמל עגול עם נערה על שמיכת פיקניק, מזרקה וזר פרחים" data-title="גרסה: הפיקניק"><figcaption>הפיקניק</figcaption></figure>
+      </div>
+      <blockquote>צורת המעוין נותנת למזרקה מסגרת יפה ומעניינת, ומראה את הכיף שיש בפארק ואת הנוף שלו.<cite>אביב, על הבחירה בסמל הסופי</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="close" data-act="flow" data-bg="#161022" style="--sbg:#161022">
+  <div class="wrap">
     <div class="outro">
       <h2>בואו ניצור משהו יחד<span>.</span></h2>
       <div>
