@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>אביב תיק עבודות</title>
-<meta name="claude:search" content="תיק עבודות אישי של מאיירת וציירת, בנוי כחוויית גלילה. שמונה עבודות בצבעי מים, אקריליק, פסטל שמן, טושים ועיפרון, כל אחת עם שם וטקסט קצר, פרויקט עיצוב אפליקציה לילדים עם סקיצות ומסכים, עיצוב סמל וקטורי לפארק המחול בנס ציונה מהרישום ועד הגרסה הסופית, ורשימת כלים: Adobe Illustrator, Canva, עיצוב בעזרת בינה מלאכותית, Instagram ו-TikTok. רקע לילי שמשנה גוון תוך כדי גלילה, גלריה שזזה לרוחב ודיוקן בעיפרון שהדף שלו נפתח למסך מלא. Portfolio, gallery, scroll story.">
+<meta name="claude:search" content="תיק עבודות אישי של מאיירת וציירת, בנוי כחוויית גלילה. שמונה עבודות בצבעי מים, אקריליק, פסטל שמן, טושים ועיפרון, כל אחת עם שם וטקסט קצר, פרויקט עיצוב אפליקציה לילדים עם סקיצות ומסכים, עיצוב סמל וקטורי לפארק המחול בנס ציונה מהרישום ועד הגרסה הסופית, פוסטים שעוצבו לאינסטגרם, ורשימת כלים: Adobe Illustrator, Canva, עיצוב בעזרת בינה מלאכותית, Instagram ו-TikTok. רקע לילי שמשנה גוון תוך כדי גלילה, גלריה שזזה לרוחב ודיוקן בעיפרון שהדף שלו נפתח למסך מלא. Portfolio, gallery, scroll story.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
@@ -47,7 +47,10 @@ html.js section{background:transparent}
 .lede{font-size:clamp(19px,1.7vw,23px);max-width:30ch;color:var(--ink)}
 .tech{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
 .tech li{border:1px solid color-mix(in srgb,var(--ink) 28%,transparent);border-radius:99px;padding:5px 14px;font-size:15px;color:var(--soft)}
-.print{justify-self:center;width:min(100%,420px);rotate:-3deg;filter:drop-shadow(0 26px 40px rgba(0,0,0,.45))}
+.portrait{justify-self:center;position:relative;width:min(100%,420px);aspect-ratio:1;margin:30px}
+.portrait img{width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:0 0 0 8px var(--bg),0 0 0 11px var(--acc),0 30px 70px rgba(0,0,0,.55)}
+.portrait::before{content:"";position:absolute;inset:-28px;border-radius:50%;border:1.5px dashed color-mix(in srgb,var(--ink) 30%,transparent)}
+.portrait::after{content:"";position:absolute;width:16%;aspect-ratio:1;border-radius:50%;background:var(--acc);bottom:4%;left:2%;box-shadow:0 10px 24px rgba(0,0,0,.4)}
 .chip{position:absolute;border-radius:50%;background-size:520%;box-shadow:0 18px 40px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.25);z-index:1}
 .c1{width:120px;height:120px;top:14%;left:44%;background-image:url(img/work3.jpg);background-position:12% 18%}
 .c2{width:70px;height:70px;top:72%;left:6%;background-image:url(img/work6.jpg);background-position:34% 22%}
@@ -190,6 +193,18 @@ html.js section.sym,section.sym{background:#fff}
 .sym blockquote::before{content:"”";color:#1aa3e6}
 .sym cite{display:block;font-style:normal;color:#4a5872;font-size:15px;margin-top:10px;font-family:Assistant,sans-serif}
 
+/* social posts */
+.posts{padding-block:clamp(70px,9vw,130px)}
+.posthead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.posthead .desc{font-size:clamp(18px,1.4vw,20px)}
+.feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:clamp(30px,4vw,50px)}
+.feed figure{margin:0}
+.feed img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 22px 44px rgba(0,0,0,.45);transition:transform .25s var(--ease)}
+.feed img:hover{transform:translateY(-4px)}
+.feed figcaption{margin-top:14px}
+.feed b{display:block;font-family:Karantina,sans-serif;font-size:30px;line-height:1}
+.feed span{display:block;color:var(--soft);font-size:15px;line-height:1.5;margin-top:4px}
+
 /* closing */
 .close{padding-block:clamp(80px,10vw,150px) 40px;overflow:hidden}
 
@@ -221,7 +236,8 @@ dialog .cap b{font-family:Karantina,sans-serif;font-size:36px;font-weight:700}
 dialog button{font:600 16px Assistant,sans-serif;color:var(--ink);background:transparent;border:1px solid color-mix(in srgb,var(--ink) 40%,transparent);border-radius:99px;padding:10px 20px;min-height:44px;cursor:pointer}
 
 @media(max-width:900px){
-.hero .wrap,.about .wrap,.feat .wrap,.split .wrap,.tools,.peak .wrap,.outro,.apphead,.reflect,.symhead,.stage2{grid-template-columns:minmax(0,1fr)}
+.hero .wrap,.about .wrap,.feat .wrap,.split .wrap,.tools,.peak .wrap,.outro,.apphead,.reflect,.symhead,.stage2,.posthead{grid-template-columns:minmax(0,1fr)}
+.feed{grid-template-columns:repeat(2,minmax(0,1fr))}
 .symhero{order:-1;width:min(80%,360px)}
 .phases{grid-template-columns:repeat(2,minmax(0,1fr))}
 .pair{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
@@ -229,21 +245,21 @@ dialog button{font:600 16px Assistant,sans-serif;color:var(--ink);background:tra
 .screens{grid-template-columns:repeat(2,minmax(0,1fr))}
 .screens figure,.screens figure.wide{grid-column:span 1}
 .screens figure.wide{grid-column:1/-1}
-.print{width:min(78%,340px);margin-top:10px}
+.portrait{width:min(70%,300px);margin:34px auto 10px}
 .split.flip{padding-top:clamp(20px,4vw,40px)}
 .split.flip figure{order:-1}
 .feat figure{width:min(100%,460px)}
 .peak .wrap{text-align:center;justify-items:center}
 .peak .desc{margin-inline:auto}
 .disc{width:min(78vw,46svh)}
-.c1{left:6%;top:56%}.c5{display:none}
+.c1,.c3,.c5{display:none}
 }
 @media(max-width:759px){
 html.js .pan{height:auto}
 html.js .pan .stage{position:relative;height:auto;padding-block:0 40px}
 .track{flex-direction:column;width:auto;transform:none!important;gap:56px}
 .card img{height:auto;width:100%}
-.bar nav{gap:14px}.bar nav a{font-size:15px}
+.bar{gap:10px}.bar nav{gap:11px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar nav a{font-size:14px;white-space:nowrap}
 html.js .pin{height:auto}html.js .pin .stage{position:relative;height:auto;min-height:0}
 html.js .feat figure img{transform:none;clip-path:none}
 .phases{grid-template-columns:minmax(0,1fr)}
@@ -267,6 +283,7 @@ html.js .feat figure img{transform:none;clip-path:none}
     <a href="#works">עבודות</a>
     <a href="#design">אפליקציה</a>
     <a href="#symbol">סמל</a>
+    <a href="#posts">פוסטים</a>
   </nav>
 </header>
 
@@ -285,7 +302,7 @@ html.js .feat figure img{transform:none;clip-path:none}
         <li>צבעי מים</li><li>דיו</li><li>אקריליק</li><li>פסטל שמן</li><li>טושים</li><li>עיפרון</li>
       </ul>
     </div>
-    <img class="print" data-rate="-.7" src="img/aviv.jpg" width="736" height="800" alt="דיוקן של אביב, מודפס על נייר עם שוליים קרועים">
+    <div class="portrait" data-rate="-.7"><img src="img/aviv-round.jpg" width="900" height="900" alt="דיוקן של אביב מחייכת, עם שיער ארוך וחולצה לבנה, על רקע סלעים ירוקים"></div>
   </div>
 </section>
 
@@ -370,8 +387,8 @@ html.js .feat figure img{transform:none;clip-path:none}
         <figcaption><h3>פנים אל פנים</h3><p class="med">צבעי מים על נייר</p><p class="desc">פרה סקרנית מתקרבת אל העדשה. פרספקטיבה של עדשה רחבה מגדילה את האף ומקטינה את הגוף, ויוצרת רגע מצחיק שמרגיש כמו צילום מהטלפון.</p></figcaption>
       </figure>
       <figure class="card">
-        <img class="zoomable" src="img/work5.jpg" width="1194" height="1600" alt="שמש לבנה ורודה שוקעת בים כהה מתחת לשמיים זרועי כוכבים" data-title="שקיעה בין הכוכבים">
-        <figcaption><h3>שקיעה בין הכוכבים</h3><p class="med">אקריליק על בד</p><p class="desc">השמש שוקעת אל ים כהה ומעליה שמיים של גלקסיה. מעברי צבע רכים מלבן לוורוד ולכחול עמוק, והשתקפות שנשברת בגלים.</p></figcaption>
+        <img class="zoomable" src="img/work5.jpg" width="1200" height="1600" alt="שני עצי דקל נוטים מעל חוף חולי, ים טורקיז עם גלים לבנים ומפרשית באופק" data-title="חוף של דקלים">
+        <figcaption><h3>חוף של דקלים</h3><p class="med">אקריליק על בד</p><p class="desc">שני דקלים נוטים מעל חוף בהיר, ים טורקיז ומפרשית אחת באופק. משיכות מכחול עבות בעננים ובגלים, וצללים סגולים של כפות הדקלים על החול.</p></figcaption>
       </figure>
     </div>
   </div>
@@ -544,6 +561,21 @@ html.js .feat figure img{transform:none;clip-path:none}
         <figure><img class="zoomable" src="img/dance/v-girl.jpg" width="900" height="815" alt="סמל עגול עם נערה על שמיכת פיקניק, מזרקה וזר פרחים" data-title="גרסה: הפיקניק"><figcaption>הפיקניק</figcaption></figure>
       </div>
       <blockquote>צורת המעוין נותנת למזרקה מסגרת יפה ומעניינת, ומראה את הכיף שיש בפארק ואת הנוף שלו.<cite>אביב, על הבחירה בסמל הסופי</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="posts" id="posts" data-act="flow" data-bg="#0f1d1a" style="--sbg:#0f1d1a">
+  <div class="wrap">
+    <div class="posthead">
+      <h2>פוסטים לרשתות</h2>
+      <p class="desc">פוסטים שעיצבתי לאינסטגרם: מסר אחד ברור, כותרת שנקראת במבט וצבע שעוצר את הגלילה.</p>
+    </div>
+    <div class="feed">
+      <figure><img class="zoomable" src="img/posts/climate.jpg" width="941" height="941" alt="פוסט: כדור הארץ מאחורי כוכב צהוב עם הכיתוב משבר האקלים 2022, גרסת ספוטיפיי" data-title="משבר האקלים 2022"><figcaption><b>משבר האקלים 2022</b><span>סיכום שנת האקלים בשפה של הסיכום השנתי בספוטיפיי.</span></figcaption></figure>
+      <figure><img class="zoomable" src="img/posts/ocean5.jpg" width="941" height="941" alt="פוסט: הספרה 5 עם בועות ודגים כתומים והכיתוב 5 עובדות מעניינות על האוקיינוס" data-title="5 עובדות על האוקיינוס"><figcaption><b>5 עובדות על האוקיינוס</b><span>שער לקרוסלה: ספרה ענקית, דגים ואצות שמזמינים להחליק הלאה.</span></figcaption></figure>
+      <figure><img class="zoomable" src="img/posts/ocean70.jpg" width="941" height="941" alt="פוסט: תרשים חצי עיגול עם 70% והכיתוב אין אוקיינוס בריא אין חיים על הכדור" data-title="אין אוקיינוס בריא"><figcaption><b>אין אוקיינוס בריא</b><span>נתון אחד גדול בתרשים פשוט: 70% מהחמצן מגיע מהאוקיינוסים.</span></figcaption></figure>
+      <figure><img class="zoomable" src="img/posts/youth.jpg" width="941" height="941" alt="פוסט: צעירה וצעיר! מה בא לכם בעיר? אייקונים של אופניים, אוכל, בית ותחבורה והזמנה לכנס צעירים" data-title="צעירה וצעיר!"><figcaption><b>צעירה וצעיר!</b><span>הזמנה לכנס צעירים לקראת הבחירות המקומיות, עם אייקונים שמספרים מה חשוב בעיר.</span></figcaption></figure>
     </div>
   </div>
 </section>
