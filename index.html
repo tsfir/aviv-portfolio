@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>אביב תיק עבודות</title>
-<meta name="claude:search" content="תיק עבודות אישי של מאיירת וציירת, בנוי כחוויית גלילה. שבע עבודות בצבעי מים, אקריליק, פסטל שמן, טושים ועיפרון, כל אחת עם שם וטקסט קצר, פרויקט עיצוב אפליקציה לילדים עם סקיצות ומסכים, עיצוב סמל וקטורי לפארק המחול בנס ציונה מהרישום ועד הגרסה הסופית, פוסטים שעוצבו לאינסטגרם, ורשימת כלים: Adobe Illustrator, Canva, עיצוב בעזרת בינה מלאכותית, Instagram ו-TikTok. רקע לילי שמשנה גוון תוך כדי גלילה, גלריה שזזה לרוחב ודיוקן בעיפרון שהדף שלו נפתח למסך מלא. Portfolio, gallery, scroll story.">
+<meta name="claude:search" content="תיק עבודות אישי של מאיירת וציירת, בנוי כחוויית גלילה. שבע עבודות בצבעי מים, אקריליק, פסטל שמן, טושים ועיפרון, כל אחת עם שם וטקסט קצר, פרויקט עיצוב אפליקציה לילדים עם מסכים נבחרים, עיצוב סמל וקטורי לפארק המחול בנס ציונה מהרישום ועד הגרסה הסופית, פוסטים שעוצבו לאינסטגרם, ורשימת כלים: Adobe Illustrator, Adobe InDesign, Canva, עיצוב בעזרת בינה מלאכותית, Instagram ו-TikTok. רקע לילי שמשנה גוון תוך כדי גלילה, גלריה שזזה לרוחב ודיוקן בעיפרון שהדף שלו נפתח למסך מלא. Portfolio, gallery, scroll story.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
@@ -149,6 +149,8 @@ html.js section.app,section.app{background:#e9f2fb}
 .screens figure.wide{grid-column:span 3}
 .screens img{width:100%;border-radius:14px;box-shadow:0 14px 30px rgba(27,35,64,.16)}
 .screens .phone img{border-radius:24px}
+.screens .phone img{aspect-ratio:600/1500;object-fit:cover;object-position:top;background:#fff}
+.screens .phone.fit img{object-fit:contain}
 .screens figcaption{margin-top:12px}
 .screens figcaption b{display:block;font-family:Karantina,sans-serif;font-size:30px;line-height:1}
 .screens figcaption span{color:#4a5272;font-size:15px}
@@ -199,6 +201,8 @@ html.js section.sym,section.sym{background:#fff}
 .posthead .desc{font-size:clamp(18px,1.4vw,20px)}
 .feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:clamp(30px,4vw,50px)}
 .feed figure{margin:0}
+.sym .note{margin-top:18px}
+.posts .note{color:var(--soft);margin-top:clamp(24px,3vw,36px)}
 .feed img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 22px 44px rgba(0,0,0,.45);transition:transform .25s var(--ease)}
 .feed img:hover{transform:translateY(-4px)}
 .feed figcaption{margin-top:14px}
@@ -318,6 +322,7 @@ html.js .feat figure img{transform:none;clip-path:none}
           <p class="med">כלי עיצוב</p>
           <ul class="toolset">
             <li lang="en" dir="ltr">Adobe Illustrator</li>
+            <li lang="en" dir="ltr">Adobe InDesign</li>
             <li lang="en" dir="ltr">Canva</li>
             <li>עיצוב בעזרת בינה מלאכותית</li>
           </ul>
@@ -450,45 +455,20 @@ html.js .feat figure img{transform:none;clip-path:none}
     </div>
 
     <div class="block">
-      <h3>מסקיצה למסך</h3>
-      <div class="pairs">
-        <div class="pair">
-          <figure class="sk"><img class="zoomable" src="img/app/s-family.jpg" width="1050" height="1400" alt="סקיצה בעיפרון של מסך משחק משפחתי" data-title="זמן משפחתי: סקיצה"></figure>
-          <span class="arrow" aria-hidden="true">←</span>
-          <figure class="phone"><img class="zoomable" src="img/app/family.jpg" width="572" height="1024" alt="מסך זמן משפחתי עם כפתורי דמקה, שחמט, קוביות וקלפים" data-title="זמן משפחתי"></figure>
-          <div><h4>זמן משפחתי</h4><p>שגרת המשחק של אחר הצהריים ממשיכה גם מרחוק: דמקה, שחמט, קוביות וקלפים, להורה ולילד יחד.</p></div>
-        </div>
-        <div class="pair">
-          <figure class="sk"><img class="zoomable" src="img/app/s-flame.jpg" width="1050" height="1400" alt="סקיצה של דמות להבה עם המספר 72" data-title="רצף דיבור: סקיצה"></figure>
-          <span class="arrow" aria-hidden="true">←</span>
-          <figure><img class="zoomable" src="img/app/flame.jpg" width="456" height="247" alt="ארבעה מסכים של דמות להבה שגדלה לפי מספר ימי הקשר ומתקררת כשהרצף בסכנה" data-title="רצף דיבור"></figure>
-          <div><h4>רצף דיבור</h4><p>דמות להבה שגדלה עם כל יום של קשר ומתקררת כשהרצף בסכנה. כך שמירת הקשר הופכת להרגל מהנה.</p></div>
-        </div>
-        <div class="pair">
-          <figure class="sk"><img class="zoomable" src="img/app/s-night.jpg" width="1400" height="1050" alt="סקיצה בעיפרון של מסך ליל מנוחה עם ירח" data-title="ליל מנוחה: סקיצה"></figure>
-          <span class="arrow" aria-hidden="true">←</span>
-          <figure><img class="zoomable" src="img/app/night.jpg" width="1400" height="764" alt="מסך ליל מנוחה על רקע שמיים כהים עם ירח" data-title="ליל מנוחה"></figure>
-          <div><h4>ליל מנוחה</h4><p>טקס לילה טוב בקול של ההורה: סיפורים והודעות שהוקלטו מראש, כדי שטקס השינה המוכר יישמר.</p></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="block">
       <h3>מסכים נבחרים</h3>
       <div class="screens">
-        <figure class="phone"><img class="zoomable" src="img/app/story.jpg" width="572" height="1024" alt="מסך הסיפור שלנו עם ספר פתוח וכפתורי הקלטה, ציור וכתיבה" data-title="הסיפור שלנו"><figcaption><b>הסיפור שלנו</b><span>ההורה והילד ממשיכים יחד את אותו סיפור, בהקלטה, בציור או בכתיבה.</span></figcaption></figure>
-        <figure class="phone"><img class="zoomable" src="img/app/letter2.jpg" width="572" height="1024" alt="מסך מעטפה סגורה עם הכיתוב מכתב מאבא" data-title="מכתב מאבא"><figcaption><b>מכתב מאבא</b><span>מכתב אישי שאפשר לפתוח שוב ושוב, משהו לשמור קרוב ללב.</span></figcaption></figure>
-        <figure class="phone"><img class="zoomable" src="img/app/letter.jpg" width="572" height="1024" alt="מכתב פתוח: ילד שלי האהוב, אני תמיד איתך. אוהב, אבא" data-title="מכתב מאבא, פתוח"><figcaption><b>והמכתב נפתח</b><span>מילים קצרות בכתב יד, על רקע רך של עננים.</span></figcaption></figure>
-        <figure class="wide"><img class="zoomable" src="img/app/calendar.jpg" width="1024" height="572" alt="לוח שנה של ינואר 2026 עם סימון חופשה ויום חזרה מהמילואים" data-title="ספירה לאחור"><figcaption><b>ספירה לאחור</b><span>לוח חודשי שמסמן את החופשה ואת יום החזרה, כדי שזמן מופשט יהיה מוחשי.</span></figcaption></figure>
-        <figure class="wide"><img class="zoomable" src="img/app/morning.jpg" width="1024" height="559" alt="מסך בוקר אור עם שמש מחייכת ושמיים בהירים" data-title="בוקר אור"><figcaption><b>בוקר אור</b><span>הודעת בוקר טוב מההורה, ברגע ההתעוררות.</span></figcaption></figure>
-        <figure class="wide"><img class="zoomable" src="img/app/video.jpg" width="1024" height="572" alt="מסך סרטונים עם וילונות תיאטרון אדומים וכפתורי הקלטה ותגובה" data-title="במה לסרטונים"><figcaption><b>במה לסרטונים</b><span>וילונות תיאטרון אדומים לצפייה ולשליחה של סרטונים, כל אחד בזמן שלו.</span></figcaption></figure>
-        <figure class="wide"><img class="zoomable" src="img/app/together.jpg" width="1024" height="559" alt="מסך ציור משותף בין ילד לאבא" data-title="ציור משותף"><figcaption><b>ציור משותף</b><span>לוח ציור שההורה והילד מציירים עליו יחד ושולחים זה לזה.</span></figcaption></figure>
+        <figure class="phone"><img class="zoomable" src="img/app/home.jpg" width="600" height="1583" alt="מסך הבית בגרסת הבוקר: בוקר טוב רתם, הודעה חדשה מאבא וארבעה כפתורים גדולים" data-title="בית, גרסת בוקר"><figcaption><b>בית, גרסת בוקר</b><span>הודעת בוקר טוב מאבא, וגישה מהירה לצ'אט, לסיפור חדש, לאבא גיבור ולמתגעגע.</span></figcaption></figure>
+        <figure class="phone"><img class="zoomable" src="img/app/stories.jpg" width="600" height="1998" alt="ספריית סיפורים לפני השינה עם כריכות ספרי ילדים" data-title="סיפורים לפני השינה"><figcaption><b>סיפורים לפני השינה</b><span>ספרייה של סיפורים שאבא הקליט מראש, כדי שטקס השינה יימשך גם כשהוא רחוק.</span></figcaption></figure>
+        <figure class="phone fit"><img class="zoomable" src="img/app/player.jpg" width="600" height="1328" alt="נגן סיפור: חנן הגנן, מסופר על ידי אבא דן" data-title="הסיפור בקול של אבא"><figcaption><b>הסיפור בקול של אבא</b><span>הסיפור מתנגן בקול של אבא, ובסוף אפשר להקליט לו מה אהבת.</span></figcaption></figure>
+        <figure class="phone"><img class="zoomable" src="img/app/dad.jpg" width="600" height="2231" alt="מסך אבא גיבור עם תמונת אבא דן, הסבר על התפקיד שלו ותמונות מאוירות מהבסיס" data-title="אבא גיבור"><figcaption><b>אבא גיבור</b><span>מסביר לילד בשפה שלו מה אבא עושה במילואים, עם הקלטה ותמונות מהבסיס.</span></figcaption></figure>
+        <figure class="phone"><img class="zoomable" src="img/app/chat.jpg" width="600" height="1476" alt="מסך צ'אט עם הודעות כתובות וקוליות בין אבא לילד" data-title="צ'אט"><figcaption><b>צ'אט</b><span>הודעות כתובות וקוליות בין אבא לילד, עם תמונות, מצלמה ואימוג'י.</span></figcaption></figure>
+        <figure class="phone"><img class="zoomable" src="img/app/sos.jpg" width="600" height="1587" alt="מסך חירום עם כפתור הקלטה גדול ורשימת ההודעות האחרונות מאבא" data-title="מסך חירום"><figcaption><b>מסך חירום</b><span>כפתור אחד גדול לרגע של געגוע: הקלטה מהירה לאבא, וכל ההודעות האחרונות ממנו במקום אחד.</span></figcaption></figure>
       </div>
     </div>
 
     <div class="reflect">
-      <blockquote>למדתי על עצמי שאני יכולה להתגבר על אתגרים משמעותיים, למשל אני ביישנית והצלחתי לערוך מספר ריאיונות עם האמהות.<cite>אביב, מתוך הרפלקציה בספר הפרויקט</cite></blockquote>
-      <p class="note">הסקיצות צוירו ביד, והדמיות המסכים הופקו מהן בעזרת Gemini, כפי שמופיע בגילוי הנאות בספר הפרויקט.</p>
+      <blockquote>למדתי על עצמי שאני יכולה להתגבר על אתגרים משמעותיים, למשל אני ביישנית והצלחתי לערוך מספר ריאיונות עם האמהות.<cite>מתוך הרפלקציה שלי בספר הפרויקט</cite></blockquote>
+      <p class="note">המסכים עוצבו ב-Adobe InDesign.</p>
     </div>
   </div>
 </section>
@@ -549,7 +529,8 @@ html.js .feat figure img{transform:none;clip-path:none}
         <figure class="chosen"><img class="zoomable" src="img/dance/final.jpg" width="888" height="1236" alt="הסמל הנבחר בצורת מעוין עם מזרקה, שביל ושני עצים" data-title="הסמל הנבחר"><figcaption>הסמל הנבחר</figcaption></figure>
         <figure><img class="zoomable" src="img/dance/v-girl.jpg" width="900" height="815" alt="סמל עגול עם נערה על שמיכת פיקניק, מזרקה וזר פרחים" data-title="גרסה: הפיקניק"><figcaption>הפיקניק</figcaption></figure>
       </div>
-      <blockquote>צורת המעוין נותנת למזרקה מסגרת יפה ומעניינת, ומראה את הכיף שיש בפארק ואת הנוף שלו.<cite>אביב, על הבחירה בסמל הסופי</cite></blockquote>
+      <blockquote>צורת המעוין נותנת למזרקה מסגרת יפה ומעניינת, ומראה את הכיף שיש בפארק ואת הנוף שלו.<cite>למה בחרתי בסמל הזה</cite></blockquote>
+      <p class="note">הסמלים עוצבו ב-Adobe Illustrator.</p>
     </div>
   </div>
 </section>
@@ -566,6 +547,7 @@ html.js .feat figure img{transform:none;clip-path:none}
       <figure><img class="zoomable" src="img/posts/ocean70.jpg" width="941" height="941" alt="פוסט: תרשים חצי עיגול עם 70% והכיתוב אין אוקיינוס בריא אין חיים על הכדור" data-title="אין אוקיינוס בריא"><figcaption><b>אין אוקיינוס בריא</b><span>נתון אחד גדול בתרשים פשוט: 70% מהחמצן מגיע מהאוקיינוסים.</span></figcaption></figure>
       <figure><img class="zoomable" src="img/posts/youth.jpg" width="941" height="941" alt="פוסט: צעירה וצעיר! מה בא לכם בעיר? אייקונים של אופניים, אוכל, בית ותחבורה והזמנה לכנס צעירים" data-title="צעירה וצעיר!"><figcaption><b>צעירה וצעיר!</b><span>הזמנה לכנס צעירים לקראת הבחירות המקומיות, עם אייקונים שמספרים מה חשוב בעיר.</span></figcaption></figure>
     </div>
+    <p class="note">הפוסטים עוצבו ב-Canva.</p>
   </div>
 </section>
 
